@@ -45,8 +45,9 @@ python -m pip install torchvision==0.25.0 --index-url https://download.pytorch.o
 python -m pip install -r requirements-baselines.txt
 python train_baseline.py --model fastdvdnet --download --device cuda
 
-## Baseline
 
+```
+Baseline repositories
 We acknowledge the authors of the following upstream implementations. The baseline adapters in this repository support retraining on the shared UHD data and degradation pipeline.
 Method	Model argument	Upstream repository	Pinned revision
 FastDVDnet	`fastdvdnet`	m-tassano/fastdvdnet	`c8fdf61`
@@ -56,6 +57,6 @@ ASwin	`aswin`	LLindn/ASwin-Video-Denoising	`cb57e1a`
 RVRT	`rvrt`	JingyunLiang/RVRT	`a5d406c`
 RViDeformer-L	`rvideformer_l`	cao-cong/RViDeformer	`4b3f274`
 The `--download` option retrieves only the required upstream files at the revisions recorded in `baselines/sources.lock.json` and verifies their SHA-256 digests. Baseline-specific compatibility adapters are located in `baselines/adapters/`. Upstream code remains subject to its respective copyright and license terms. Please refer to the original repositories and cite the corresponding papers when using these methods.
-```
+
 
 Choose `fastdvdnet`, `bsvd32`, `bsvd64`, `shift_s`, `shift_plus`, `aswin`, `rvrt` or `rvideformer_l`. The first run fetches and verifies the selected [upstream files](baselines/sources.lock.json) under `third_party/`. Reuse the same data and configuration. Add `--resume` to continue from `runs/baselines/<model>/train/last.pth`.
