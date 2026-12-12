@@ -47,16 +47,13 @@ python train_baseline.py --model fastdvdnet --download --device cuda
 
 
 ```
-Baseline repositories
-We acknowledge the authors of the following upstream implementations. The baseline adapters in this repository support retraining on the shared UHD data and degradation pipeline.
-Method	Model argument	Upstream repository	Pinned revision
-FastDVDnet	`fastdvdnet`	m-tassano/fastdvdnet	`c8fdf61`
-BSVD-32 / BSVD-64	`bsvd32` / `bsvd64`	ChenyangQiQi/BSVD	`29a6f05`
-Shift-Net-s / Shift-Net+	`shift_s` / `shift_plus`	dasongli1/Shift-Net	`450a4f2`
-ASwin	`aswin`	LLindn/ASwin-Video-Denoising	`cb57e1a`
-RVRT	`rvrt`	JingyunLiang/RVRT	`a5d406c`
-RViDeformer-L	`rvideformer_l`	cao-cong/RViDeformer	`4b3f274`
-The `--download` option retrieves only the required upstream files at the revisions recorded in `baselines/sources.lock.json` and verifies their SHA-256 digests. Baseline-specific compatibility adapters are located in `baselines/adapters/`. Upstream code remains subject to its respective copyright and license terms. Please refer to the original repositories and cite the corresponding papers when using these methods.
+## Baseline
 
 
+fastdvdnet: https://github.com/m-tassano/fastdvdnet
+bsvd: https://github.com/chenyangqiqi/bsvd
+shiftnet: https://github.com/dasongli1/Shift-Net
+aswin: https://github.com/LLindn/ASwin-Video-Denoising
+rvrt: https://github.com/JingyunLiang/RVRT
+rvideformer: https://github.com/cao-cong/RViDeformer
 Choose `fastdvdnet`, `bsvd32`, `bsvd64`, `shift_s`, `shift_plus`, `aswin`, `rvrt` or `rvideformer_l`. The first run fetches and verifies the selected [upstream files](baselines/sources.lock.json) under `third_party/`. Reuse the same data and configuration. Add `--resume` to continue from `runs/baselines/<model>/train/last.pth`.
