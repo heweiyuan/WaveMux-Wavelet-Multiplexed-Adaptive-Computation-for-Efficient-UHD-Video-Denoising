@@ -28,7 +28,7 @@ python train.py --device cuda
 ```
 
 ## Baseline
-
+https://github.com/LLindn/ASwin-Video-Denoising; https://github.com/LLindn/ASwin-Video-Denoising; https://github.com/chenyangqiqi/bsvd; https://github.com/dasongli1/Shift-Net; 
 
 ## Data
 
