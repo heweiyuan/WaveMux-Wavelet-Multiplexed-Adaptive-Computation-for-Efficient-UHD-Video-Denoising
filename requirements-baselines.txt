@@ -1,0 +1,5 @@
+-r requirements.txt
+torchvision==0.25.0
+einops==0.8.2
+ACSConv==0.1.1
+setuptools>=68,<81

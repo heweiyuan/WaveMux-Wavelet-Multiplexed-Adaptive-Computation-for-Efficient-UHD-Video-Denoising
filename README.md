@@ -44,16 +44,6 @@ Use a video or a frame directory as input and an empty output folder. PNGs use t
 python -m pip install torchvision==0.25.0 --index-url https://download.pytorch.org/whl/cu130
 python -m pip install -r requirements-baselines.txt
 python train_baseline.py --model fastdvdnet --download --device cuda
-
-
 ```
-## Baseline
 
-
-fastdvdnet: https://github.com/m-tassano/fastdvdnet
-bsvd: https://github.com/chenyangqiqi/bsvd
-shiftnet: https://github.com/dasongli1/Shift-Net
-aswin: https://github.com/LLindn/ASwin-Video-Denoising
-rvrt: https://github.com/JingyunLiang/RVRT
-rvideformer: https://github.com/cao-cong/RViDeformer
 Choose `fastdvdnet`, `bsvd32`, `bsvd64`, `shift_s`, `shift_plus`, `aswin`, `rvrt` or `rvideformer_l`. The first run fetches and verifies the selected [upstream files](baselines/sources.lock.json) under `third_party/`. Reuse the same data and configuration. Add `--resume` to continue from `runs/baselines/<model>/train/last.pth`.
